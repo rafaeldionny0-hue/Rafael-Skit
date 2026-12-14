@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="espaco_4">4dp</dimen>
+    <dimen name="espaco_8">8dp</dimen>
+    <dimen name="espaco_16">16dp</dimen>
+    <dimen name="espaco_24">24dp</dimen>
+    <dimen name="toque_min">48dp</dimen>
+    <dimen name="raio_cartao">12dp</dimen>
+    <dimen name="raio_botao">24dp</dimen>
+</resources>

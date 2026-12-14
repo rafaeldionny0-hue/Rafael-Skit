@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Horizonte</string>
+    <string name="titulo_inicio">Início</string>
+    <string name="titulo_agenda">Agenda</string>
+    <string name="titulo_tarefas">Tarefas</string>
+    <string name="titulo_habitos">Hábitos</string>
+    <string name="titulo_projetos">Projetos</string>
+    <string name="titulo_notas">Notas</string>
+    <string name="titulo_favoritos">Favoritos</string>
+    <string name="titulo_relatorios">Relatórios</string>
+    <string name="titulo_configuracoes">Configurações</string>
+    <string name="abrir_menu">Abrir menu lateral</string>
+</resources>

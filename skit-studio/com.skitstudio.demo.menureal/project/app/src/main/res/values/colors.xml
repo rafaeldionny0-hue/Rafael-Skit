@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="indigo_900">#FF1A237E</color>
+    <color name="indigo_700">#FF283593</color>
+    <color name="indigo_500">#FF3F51B5</color>
+    <color name="indigo_200">#FFC5CAE9</color>
+    <color name="indigo_100">#FFE8EAF6</color>
+    <color name="petroleo_900">#FF004D40</color>
+    <color name="petroleo_700">#FF00695C</color>
+    <color name="petroleo_500">#FF00897B</color>
+    <color name="petroleo_200">#FF80CBC4</color>
+    <color name="fundo_claro">#FFF5F7FA</color>
+    <color name="cartao">#FFFFFFFF</color>
+    <color name="texto_primario">#FF212121</color>
+    <color name="texto_secundario">#FF546E7A</color>
+    <color name="divisor">#FFE0E0E0</color>
+    <color name="alerta">#FFC62828</color>
+    <color name="sucesso">#FF2E7D32</color>
+    <color name="branco">#FFFFFFFF</color>
+</resources>

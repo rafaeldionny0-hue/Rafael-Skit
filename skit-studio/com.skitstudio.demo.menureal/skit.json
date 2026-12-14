@@ -1,0 +1,14 @@
+{
+  "appName": "Menu IA",
+  "packageName": "com.skitstudio.demo.menureal",
+  "kind": "androidStudio",
+  "minSdk": 24,
+  "targetSdk": 36,
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "createdAt": 1797201055628,
+  "colorPrimary": "#6C63FF",
+  "colorPrimaryDark": "#5348D6",
+  "colorAccent": "#00E5FF",
+  "material3": false
+}
